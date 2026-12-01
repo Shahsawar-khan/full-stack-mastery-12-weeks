@@ -1,17 +1,17 @@
-# Week 1: GreenLeaf Boutique Landing Page
+# Week 1: GreenLeaf Boutique - E-commerce Landing Page
 
 ## 🎯 Objective
-To build a production-ready, mobile-responsive landing page for a boutique clothing brand using HTML and Tailwind CSS.
+Build a production-ready, fully responsive landing page for a boutique brand using Vanilla HTML, CSS, and JavaScript. The page includes a functional shopping cart to demonstrate client-side state management.
 
 ## 🛠️ Tech Stack
-- HTML5
-- Tailwind CSS (via CDN for rapid prototyping)
-- Google Fonts (Playfair Display & Inter)
+- HTML5 (Semantic structure)
+- Vanilla CSS (Custom properties, Flexbox, Grid)
+- Vanilla JavaScript (DOM manipulation, array methods)
 
-## 🧠 Design & Architecture Decisions
-- **Typography:** Used a serif font (`Playfair Display`) for headings to convey elegance and a sans-serif (`Inter`) for body text for maximum readability.
-- **Color Palette:** Used a warm, earthy tone (stone) with deep green accents to reflect the "GreenLeaf" brand identity (sustainability/nature).
-- **Responsiveness:** Built mobile-first. The navigation collapses on small screens, and the product grid adjusts from 1 column on mobile to 4 columns on desktop.
+## 🧠 Architecture & Design Decisions
+- **Separation of Concerns:** Separated HTML, CSS, and JS into dedicated folders (`css/`, `js/`) for maintainability.
+- **Data-Driven Products:** Used `data-*` attributes (`data-name`, `data-price`) on the "Add to Cart" buttons. This means a developer can add a new product by simply copying a `<div class="product-card">` block, without touching the JavaScript logic.
+- **State Management:** Used a simple JavaScript array (`let cart = []`) to track cart items. When an item is added, the UI is dynamically re-rendered based on the array state.
 
 ## 🚀 How to Run
-Simply open the `index.html` file in any web browser. No build tools or local server required.
+Open `index.html` directly in any modern browser. No build steps or local server required.

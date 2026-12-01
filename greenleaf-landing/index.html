@@ -3,111 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GreenLeaf Boutique - Seasonal Collection</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <title>GreenLeaf Boutique | Sustainable Fashion</title>
+    
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3 { font-family: 'Playfair Display', serif; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-stone-50 text-stone-800">
+<body>
 
-    <!-- Navbar -->
-    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <div class="flex-shrink-0 flex items-center">
-                    <span class="text-2xl font-bold text-green-800 tracking-tight">GreenLeaf<span class="text-stone-800">.</span></span>
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#" class="text-stone-600 hover:text-green-700 font-medium transition">Shop</a>
-                    <a href="#" class="text-stone-600 hover:text-green-700 font-medium transition">Our Story</a>
-                    <a href="#" class="text-stone-600 hover:text-green-700 font-medium transition">Sustainability</a>
-                    <a href="#contact" class="text-stone-600 hover:text-green-700 font-medium transition">Contact</a>
-                </div>
-                <div class="flex items-center space-x-4">
-                    <a href="#" class="text-stone-600 hover:text-green-700">🛒</a>
-                </div>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>Free shipping on all orders over $100. Shop now.</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">GreenLeaf<span>.</span></div>
+            
+            <ul class="nav-links">
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cart-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header class="relative bg-stone-100 overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-32 flex flex-col md:flex-row items-center">
-            <div class="md:w-1/2 md:pr-12 text-center md:text-left z-10">
-                <span class="text-green-700 font-semibold tracking-widest uppercase text-sm mb-2 block">New Arrival</span>
-                <h1 class="text-5xl md:text-6xl font-bold text-stone-900 leading-tight mb-6">Embrace the <br>Season in Style.</h1>
-                <p class="text-lg text-stone-600 mb-8 max-w-md mx-auto md:mx-0">Discover our curated collection of sustainable, handcrafted garments designed for the modern wardrobe.</p>
-                <a href="#shop" class="inline-block bg-green-700 hover:bg-green-800 text-white font-medium px-8 py-3 rounded-full transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Shop The Collection</a>
-            </div>
-            <div class="md:w-1/2 mt-12 md:mt-0 relative">
-                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Seasonal Fashion" class="rounded-2xl shadow-2xl object-cover h-[500px] w-full">
-            </div>
+    <header class="hero">
+        <div class="hero-content">
+            <span class="tagline">New Arrival</span>
+            <h1>Embrace the <br>Season in Style.</h1>
+            <p>Discover our curated collection of sustainable, handcrafted garments designed for the modern wardrobe.</p>
+            <a href="#shop" class="btn-primary">Shop The Collection</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="GreenLeaf Hero">
         </div>
     </header>
 
-    <!-- Seasonal Collection -->
-    <section id="shop" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-stone-900 mb-4">The Autumn Edit</h2>
-                <p class="text-stone-500 max-w-2xl mx-auto">Warm tones, organic fabrics, and timeless silhouettes. Explore our latest seasonal pieces.</p>
+    <!-- Featured Products -->
+    <section id="shop" class="products-section">
+        <div class="section-header">
+            <h2>The Autumn Edit</h2>
+            <p>Warm tones, organic fabrics, and timeless silhouettes.</p>
+        </div>
+        
+        <div class="product-grid">
+            <!-- Product 1 (Copy this block to add more products later) -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sweater">
+                    <button class="add-to-cart" 
+                            data-name="Organic Knit Sweater" 
+                            data-price="85"
+                            data-image="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80">
+                        Add to Cart
+                    </button>
+                </div>
+                <div class="product-info">
+                    <h3>Organic Knit Sweater</h3>
+                    <p>$85.00</p>
+                </div>
             </div>
-            
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <!-- Product 1 -->
-                <div class="group cursor-pointer">
-                    <div class="relative overflow-hidden rounded-xl bg-stone-100 h-80 mb-4">
-                        <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Knit Sweater" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
-                    </div>
-                    <h3 class="text-lg font-semibold text-stone-800">Organic Knit Sweater</h3>
-                    <p class="text-stone-500 font-medium">$85.00</p>
+
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Trench Coat">
+                    <button class="add-to-cart" data-name="Classic Trench Coat" data-price="150" data-image="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80">Add to Cart</button>
                 </div>
-                <!-- Product 2 -->
-                <div class="group cursor-pointer">
-                    <div class="relative overflow-hidden rounded-xl bg-stone-100 h-80 mb-4">
-                        <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Trench Coat" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
-                    </div>
-                    <h3 class="text-lg font-semibold text-stone-800">Classic Trench Coat</h3>
-                    <p class="text-stone-500 font-medium">$150.00</p>
+                <div class="product-info">
+                    <h3>Classic Trench Coat</h3>
+                    <p>$150.00</p>
                 </div>
-                <!-- Product 3 -->
-                <div class="group cursor-pointer">
-                    <div class="relative overflow-hidden rounded-xl bg-stone-100 h-80 mb-4">
-                        <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Linen Shirt" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
-                    </div>
-                    <h3 class="text-lg font-semibold text-stone-800">Relaxed Linen Shirt</h3>
-                    <p class="text-stone-500 font-medium">$55.00</p>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Linen Shirt">
+                    <button class="add-to-cart" data-name="Relaxed Linen Shirt" data-price="55" data-image="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80">Add to Cart</button>
                 </div>
-                <!-- Product 4 -->
-                <div class="group cursor-pointer">
-                    <div class="relative overflow-hidden rounded-xl bg-stone-100 h-80 mb-4">
-                        <img src="https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Denim Jeans" class="object-cover w-full h-full group-hover:scale-105 transition duration-500">
-                    </div>
-                    <h3 class="text-lg font-semibold text-stone-800">Straight-Leg Denim</h3>
-                    <p class="text-stone-500 font-medium">$95.00</p>
+                <div class="product-info">
+                    <h3>Relaxed Linen Shirt</h3>
+                    <p>$55.00</p>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Jeans">
+                    <button class="add-to-cart" data-name="Straight-Leg Denim" data-price="95" data-image="https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80">Add to Cart</button>
+                </div>
+                <div class="product-info">
+                    <h3>Straight-Leg Denim</h3>
+                    <p>$95.00</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer id="contact" class="bg-green-900 text-white py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
-            <div class="mb-6 md:mb-0">
-                <span class="text-2xl font-bold tracking-tight">GreenLeaf.</span>
-                <p class="text-green-200 mt-2 text-sm">Sustainable fashion for a better tomorrow.</p>
-            </div>
-            <div class="flex space-x-6 text-sm text-green-200">
-                <a href="#" class="hover:text-white transition">Privacy Policy</a>
-                <a href="#" class="hover:text-white transition">Terms of Service</a>
-                <a href="#" class="hover:text-white transition">Instagram</a>
-            </div>
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart">&times;</button>
         </div>
-    </footer>
+        <div class="cart-items" id="cart-items">
+            <!-- Items will be injected via JS -->
+            <p class="empty-cart-msg">Your cart is currently empty.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn-primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+    
+    <!-- Overlay for Cart -->
+    <div class="overlay" id="overlay"></div>
 
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
 </body>
 </html>
